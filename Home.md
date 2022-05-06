@@ -10,3 +10,8 @@ public RoleHierarchy roleHierarchy() {
 }
 
 **Ta bort AuthController?**
+
+
+KVAR ATT GÖRA:
+
+Minst 3 custom exceptions, readme-fil, gemensam rapport & felhantering för endpoints.
